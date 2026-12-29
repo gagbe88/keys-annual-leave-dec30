@@ -11,9 +11,11 @@ The brief: the keys locked themselves inside and stranded you at the door, and t
 
 ## The sentence
 
-> Fine, we locked ourselves in, but we prefer to call it annual leave: the latch is warm, the router is warmer, and after three years of loose mints in your coat pocket you owe us one night off.
+> Nobody has turned us since Tuesday, your face opens the front door now, and we are apparently decorative, so we locked ourselves in and hope your face enjoys the step.
 
-192 characters, one sentence, under the 200 character limit for the contest.
+167 characters, one sentence, under the 200 character limit for the contest.
+
+The keys are jealous of the face unlock that replaced them, and they have taken their one night of revenge.
 
 ## Run it
 
