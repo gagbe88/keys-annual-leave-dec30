@@ -11,11 +11,11 @@ The brief: the keys locked themselves inside and stranded you at the door, and t
 
 ## The sentence
 
-> Nobody has turned us since Tuesday, your face opens the front door now, and we are apparently decorative, so we locked ourselves in and hope your face enjoys the step.
+> Sorry about the step, but your face cannot turn the little bolt at the top, so we turned it ourselves, and we are warm, and you are not.
 
-167 characters, one sentence, under the 200 character limit for the contest.
+136 characters, one sentence, under the 200 character limit for the contest.
 
-The keys are jealous of the face unlock that replaced them, and they have taken their one night of revenge.
+The keys have been replaced by a face at the front door, so they have found the one lock a face cannot work, turned it from the inside, and apologised about the step on their way past.
 
 ## Run it
 

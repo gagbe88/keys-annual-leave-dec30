@@ -8,9 +8,8 @@ from pathlib import Path
 import sys
 
 ENTRY_SENTENCE = (
-    "Nobody has turned us since Tuesday, your face opens the front door now, "
-    "and we are apparently decorative, so we locked ourselves in and hope "
-    "your face enjoys the step."
+    "Sorry about the step, but your face cannot turn the little bolt at the "
+    "top, so we turned it ourselves, and we are warm, and you are not."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
